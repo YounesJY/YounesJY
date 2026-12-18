@@ -10,7 +10,7 @@
 
 <p align="center">
   🎓 Computer Science & Software Engineering student at ENSA Agadir<br>
-  📘 Self-learning through <strong>Programming Advices</strong> (Levels 1–21, 25, and 26)<br>
+  📘 Self-learning through <strong>Programming Advices</strong> (Levels 1–22, 25, and 26)<br>
   🧩 Backend development · APIs · Databases · Architecture<br>
   🛠️ I want to understand why a design works before I write the code<br>
   🤖 Exploring AI-assisted engineering and MCP-based workflows
@@ -25,12 +25,12 @@
 | **Languages** | C++, C#, Java, Python, SQL, T-SQL, JavaScript, HTML, CSS, VBA |
 | **Core CS** | Data Structures, Algorithms (Levels 1–5), OOP, Problem Solving |
 | **Databases** | SQL Server, MySQL, SQLite, PostgreSQL; normalization, ERD, stored procedures, transactions, triggers, CTEs, window functions |
-| **C# & .NET** | Delegates, Events, Multithreading, Tasks, TPL, async/await, Reflection, Attributes, Serialization, Cryptography, Registry |
+| **C# & .NET** | Delegates, Events, Multithreading, Tasks, TPL, async/await, Collections, LINQ, Reflection, Attributes, Serialization, Cryptography, Registry |
 | **Backend & APIs** | ASP.NET Core, Spring Boot, Django, REST, HTTP, Model Binding, DTOs, 3-Tier Architecture, Contracts Pattern |
 | **Security** | JWT, refresh tokens, BCrypt, role and policy authorization, rate limiting, CORS, HTTPS |
 | **Data Access** | ADO.NET (DataTable, DataSet, DataView, DataAdapter, Transactions), Hibernate, Entity Framework |
 | **Desktop** | WinForms, User Controls, Custom Controls, Event-Driven Programming |
-| **DevOps & Tools** | Git, GitHub, GitHub Actions, GitLab, Docker, Jenkins, Linux, Postman, Swagger |
+| **DevOps & Tools** | Git, GitHub, Git workflows (branching, merging, rebasing, cherry-pick, undo), GitHub Actions, GitLab, Docker, Jenkins, Linux, Postman, Swagger |
 | **Protocols** | REST, gRPC |
 
 <br>
@@ -55,15 +55,20 @@ Completed:
 - ✅ Introduction to RESTful APIs: HTTP, controllers, routing, model binding, DTOs, 3-tier with a database
 - ✅ Secure Your APIs: JWT, refresh tokens, role and policy authorization, rate limiting, CORS
 
-🔜 Remaining: Levels 22–24.
+In progress:
+
+- 🔄 **Data Structures Level 2 in C#**: collections (`List<T>`, `Dictionary`, `HashSet`, sorted collections), arrays, LINQ, collection interfaces, `IComparable`
+- 🔄 **Git & GitHub for Beginners**: version control, branching, merging, rebasing, cherry-pick, reset/restore/revert, pull requests
+
+🔜 Remaining: Levels 23–24.
 
 ➡️ **[View the full repository →](https://github.com/YounesJY/ProgrammingAdvices-Roadmap)**
 
 Inside the repository:
 
-- 22 level folders: Levels 1, 3–21, 25, and 26. Level 2 was done on paper and is not in the repository.
-- 4,429 files outside Visual Studio build folders.
-- 320 commits from 2025-11-06 to 2026-10-30.
+- 23 level folders: Levels 1, 3–22, 25, and 26, plus a standalone Git & GitHub for Beginners folder. Level 2 was done on paper and is not in the repository.
+- 4,791 files outside Visual Studio build folders.
+- 393 commits from 2025-11-06 to 2026-12-09.
 
 <br>
 
@@ -114,6 +119,8 @@ Team project with two developers. Role-based authentication and CRUD.
 
 - **Bank/ATM (C++)**: console banking systems across Levels 7, 8, and 11. Level 7 stores client records in files; Level 8 adds ATM workflows; Level 11 adds users, permissions, and currency exchange.
 - **Contacts (ADO.NET)**: CRUD app in console and WinForms, split into presentation, business, and data access.
+- **C# Collections & LINQ**: Level 22 includes 27 lesson projects and 100 notes on lists, dictionaries, hash sets, arrays, LINQ, and collection interfaces.
+- **Git & GitHub notes**: 48 notes and 32 videos covering version control, branching, merging, rebasing, cherry-pick, undo/reset, and pull requests.
 - **T-SQL practice**: 110 scripts covering control flow, transactions, cursors, CTEs, triggers, functions, and window functions.
 
 <br>
