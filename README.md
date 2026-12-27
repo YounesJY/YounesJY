@@ -6,19 +6,19 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=500&color=2E9EFF&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Self-Learning+Developer;Backend+%26+API+Enthusiast;Programming+Advices+Journey" />
 </div>
 
-<h2 align="center">👋 Hi, I'm Younes</h2>
+<h2 align="center">Hi, I'm Younes</h2>
 
 <p align="center">
-  🎓 Computer Science & Software Engineering student at ENSA Agadir<br>
-  📘 Self-learning through <strong>Programming Advices</strong> (Levels 1–22, 25, and 26)<br>
-  🧩 Backend development · APIs · Databases · Architecture<br>
-  🛠️ I want to understand why a design works before I write the code<br>
-  🤖 Exploring AI-assisted engineering and MCP-based workflows
+  Computer Science & Software Engineering student at ENSA Agadir<br>
+  Self-learning through <strong>Programming Advices</strong> (Levels 1–22, 25, and 26)<br>
+  Backend development · APIs · Databases · Architecture<br>
+  I want to understand why a design works before I write the code<br>
+  Exploring AI-assisted engineering and MCP-based workflows
 </p>
 
 <br>
 
-## 🧠 What I've learned (so far)
+## What I've learned (so far)
 
 | Category | Technologies & Concepts |
 | --- | --- |
@@ -35,34 +35,40 @@
 
 <br>
 
-## 🗺️ Roadmap progress
+## Interests
+
+I'm interested in LLMs, the architecture behind them, and retrieval-augmented generation (RAG) systems. I'm willing to explore these areas.
+
+<br>
+
+## Roadmap progress
 
 I follow **Dr. Mohammed Abu-Hadhoud's** Programming Advices roadmap.
 
 Completed:
 
-- ✅ Programming Foundations (Levels 1 & 2)
-- ✅ Algorithms & Problem Solving (Levels 1–5)
-- ✅ C++ (Levels 1 & 2)
-- ✅ OOP (Concepts & Applications, in C++ and C#)
-- ✅ Data Structures Level 1
-- ✅ SQL Database (Concepts, Practice, and Projects)
-- ✅ C# Level 1
-- ✅ ADO.NET
-- ✅ **DVLD Full Project**: 30 forms, 12 user controls, four-project 3-tier solution, SQL Server backend
-- ✅ C# Level 2: delegates, events, threading, TPL, async, reflection, serialization, cryptography
-- ✅ Database Level 2: T-SQL programming, transactions, cursors, CTEs, triggers, stored procedures, window functions
-- ✅ Introduction to RESTful APIs: HTTP, controllers, routing, model binding, DTOs, 3-tier with a database
-- ✅ Secure Your APIs: JWT, refresh tokens, role and policy authorization, rate limiting, CORS
+- Programming Foundations (Levels 1 & 2)
+- Algorithms & Problem Solving (Levels 1–5)
+- C++ (Levels 1 & 2)
+- OOP (Concepts & Applications, in C++ and C#)
+- Data Structures Level 1
+- SQL Database (Concepts, Practice, and Projects)
+- C# Level 1
+- ADO.NET
+- **DVLD Full Project**: 30 forms, 12 user controls, four-project 3-tier solution, SQL Server backend
+- C# Level 2: delegates, events, threading, TPL, async, reflection, serialization, cryptography
+- Database Level 2: T-SQL programming, transactions, cursors, CTEs, triggers, stored procedures, window functions
+- Introduction to RESTful APIs: HTTP, controllers, routing, model binding, DTOs, 3-tier with a database
+- Secure Your APIs: JWT, refresh tokens, role and policy authorization, rate limiting, CORS
 
 In progress:
 
-- 🔄 **Data Structures Level 2 in C#**: collections (`List<T>`, `Dictionary`, `HashSet`, sorted collections), arrays, LINQ, collection interfaces, `IComparable`
-- 🔄 **Git & GitHub for Beginners**: version control, branching, merging, rebasing, cherry-pick, reset/restore/revert, pull requests
+- **Data Structures Level 2 in C#**: collections (`List<T>`, `Dictionary`, `HashSet`, sorted collections), arrays, LINQ, collection interfaces, `IComparable`
+- **Git & GitHub for Beginners**: version control, branching, merging, rebasing, cherry-pick, reset/restore/revert, pull requests
 
-🔜 Remaining: Levels 23–24.
+Remaining: Levels 23–24.
 
-➡️ **[View the full repository →](https://github.com/YounesJY/ProgrammingAdvices-Roadmap)**
+**[View the full repository](https://github.com/YounesJY/ProgrammingAdvices-Roadmap)**
 
 Inside the repository:
 
@@ -72,7 +78,7 @@ Inside the repository:
 
 <br>
 
-## 📦 Featured Projects
+## Featured Projects
 
 ### DVLD: Driving License Management System
 
@@ -83,7 +89,7 @@ A 3-tier desktop application built with C# and SQL Server.
 - Event Exposure Pattern and transactions
 - SQL Server database; the repository includes `DummyData.sql`, not the full schema
 
-➡️ [Repository](https://github.com/YounesJY/ProgrammingAdvices-Roadmap)
+[Repository](https://github.com/YounesJY/ProgrammingAdvices-Roadmap)
 
 ### StudentAPI: 3-tier ASP.NET Core Web API
 
@@ -95,7 +101,7 @@ A layered REST API with a SQL Server backend.
 - CRUD endpoints return 200, 201, 204, 400, or 404
 - Swagger/OpenAPI documentation
 
-➡️ [Repository](https://github.com/YounesJY/StudentAPIProject)
+[Repository](https://github.com/YounesJY/StudentAPIProject)
 
 ### Win32 API Demos: C# and P/Invoke
 
@@ -105,7 +111,7 @@ Twelve standalone demos that call native Windows APIs from C#.
 - Audio control through NAudio; Wi-Fi adapter enumeration through Wlanapi
 - Office COM interop with Outlook, Word, Excel, and PowerPoint
 
-➡️ [Repository](https://github.com/YounesJY/Win32-Api-Demos)
+[Repository](https://github.com/YounesJY/Win32-Api-Demos)
 
 ### Karate Club Management: Java EE
 
@@ -125,7 +131,7 @@ Team project with two developers. Role-based authentication and CRUD.
 
 <br>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -165,7 +171,7 @@ Team project with two developers. Role-based authentication and CRUD.
 
 <br>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=YounesJY&theme=gruvbox&hide_border=true&background=0d1117&stroke=2E9EFF&ring=2E9EFF&fire=2E9EFF" width="48%" alt="GitHub streak stats for YounesJY" />
@@ -173,7 +179,7 @@ Team project with two developers. Role-based authentication and CRUD.
 
 <br>
 
-## 🔗 Connect
+## Connect
 
 - **GitHub:** [YounesJY](https://github.com/YounesJY)
 - **LinkedIn:** [jayid-younes](https://www.linkedin.com/in/jayid-younes/)
